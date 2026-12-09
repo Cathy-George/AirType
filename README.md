@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Virtual Keyboard & Air Mouse System
 
 A futuristic, completely touchless computer interaction system built with Python, OpenCV, and MediaPipe. 
@@ -33,3 +34,6 @@ python key.py
 2. Your camera will activate, presenting a large 1600x900 window containing the Virtual Keyboard on the right.
 3. Bring your **left hand** in frame to control the mouse pointer. Pinch your thumb and index finger together to Left Click.
 4. Bring your **right hand** in frame and hover your index finger over the augment keyboard keys. Pinch your thumb and index together to type the letter!
+=======
+# AirType
+>>>>>>> 491d0c8c3bc5ec3afd240d1479c454f10bcfe424
